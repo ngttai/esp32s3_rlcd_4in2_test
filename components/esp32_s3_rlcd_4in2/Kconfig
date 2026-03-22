@@ -1,0 +1,35 @@
+menu "ESP32-S3-RLCD-4.2 Board Configuration"
+
+    config BSP_LCD_ENABLED
+        bool "Enable LCD Display (ST7305)"
+        default y
+        help
+            Enable the 4.2" RLCD display with ST7305 driver.
+
+    config BSP_I2C_ENABLED
+        bool "Enable I2C Bus"
+        default y
+        help
+            Enable I2C bus for PCF85063 RTC and SHTC3 sensors.
+
+    config BSP_RTC_ENABLED
+        bool "Enable PCF85063 RTC"
+        default y
+        depends on BSP_I2C_ENABLED
+        help
+            Enable PCF85063 Real-Time Clock support.
+
+    config BSP_TEMP_SENSOR_ENABLED
+        bool "Enable SHTC3 Temperature/Humidity Sensor"
+        default y
+        depends on BSP_I2C_ENABLED
+        help
+            Enable SHTC3 temperature and humidity sensor support.
+
+    config BSP_I2C_CLOCK_SPEED
+        int "I2C Clock Speed (Hz)"
+        default 400000
+        help
+            I2C bus clock speed in Hz (default: 400kHz).
+
+endmenu

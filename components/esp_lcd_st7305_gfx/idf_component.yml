@@ -1,0 +1,6 @@
+version: "1.0.0"
+description: ST7305 graphics helper component
+url: https://github.com/espressif/esp-idf
+dependencies:
+  idf:
+    version: ">=4.4"

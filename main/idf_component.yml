@@ -1,0 +1,22 @@
+## IDF Component Manager Manifest File
+version: "1.0.0"
+
+dependencies:
+  idf:
+    version: ">=5.0"
+  
+  esp32_s3_rlcd_4in2:
+    path: ../components/esp32_s3_rlcd_4in2
+    version: "*"
+
+  espressif/avi_player:
+    version: "^2.0.0"
+
+  lvgl/lvgl:
+    version: "^9.5.0"
+
+  espressif/esp_lvgl_port:
+    version: "^2.7.2"
+
+  espressif/esp_lvgl_adapter:
+    version: "^0.4.1"

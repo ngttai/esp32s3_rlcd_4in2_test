@@ -1,0 +1,16 @@
+## IDF Component Manager Manifest File
+## Documentation: https://docs.espressif.com/projects/idf-component-manager
+
+version: "1.0.0"
+description: "BSP for Waveshare ESP32-S3-RLCD-4.2 board"
+url: https://docs.waveshare.com/ESP32-S3-RLCD-4.2
+repository: https://github.com/waveshareteam/ESP32-S3-RLCD-4.2
+
+dependencies:
+  idf:
+    version: ">=5.0"
+  
+  # ST7305 RLCD driver component (esp_lcd is built-in to ESP-IDF)
+  esp_lcd_st7305:
+    path: ../esp_lcd_st7305
+    version: "*"
